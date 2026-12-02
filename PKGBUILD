@@ -1,6 +1,6 @@
 pkgname=parch-labwc-config
-pkgver=1.0
-pkgrel=1
+pkgver=1.1
+pkgrel=2
 pkgdesc="Parch Linux LABWC dotfiles"
 depends=(
     'labwc'
